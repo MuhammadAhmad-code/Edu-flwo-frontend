@@ -1,0 +1,27 @@
+export const ar = {
+  brand: "إديوفلو",
+  brandEn: "EduFlow",
+  tagline: "منصة تعليمية مصرية متكاملة للمرحلتين الإعدادية والثانوية",
+  nav: {
+    home: "الرئيسية",
+    courses: "الكورسات",
+    teachers: "المعلمون",
+    applyTeacher: "انضم كمعلم",
+    login: "تسجيل الدخول",
+    register: "حساب جديد",
+    studentDashboard: "لوحة الطالب",
+    teacherDashboard: "لوحة المعلم",
+    adminDashboard: "الإدارة",
+    logout: "تسجيل الخروج",
+  },
+  common: {
+    loading: "جاري التحميل...",
+    retry: "إعادة المحاولة",
+    save: "حفظ التغييرات",
+    cancel: "إلغاء",
+    submit: "إرسال",
+    free: "مجاني",
+    currency: "ج.م",
+    emptyTitle: "لا توجد بيانات حالياً",
+  },
+} as const;
